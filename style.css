@@ -1,0 +1,192 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    box-sizing: border-box;
+    background-color: wheat;
+}
+
+.main-card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    height:29rem;
+    width: 22rem;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 30px;
+    box-shadow: 20px 20px 400px rgb(182, 21, 21);
+    animation: main-card 3s ease-in-out 7s infinite;
+}
+
+@keyframes main-card {
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.1);
+    }
+}
+
+.img-main-cover{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top:3rem;
+}
+
+.main-img-person{
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    animation: image-my 3s linear infinite;
+}
+
+@keyframes image-my {
+    from{
+        transform: translateY(7px);
+    }
+    to{
+        transform: translateY(-8px);
+    }
+}
+
+.name{
+    color: green;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-top: 1rem;
+    text-align: center;
+    animation: name-my 2s linear infinite;
+}
+
+@keyframes name-my {
+    0%{
+        color: navy;
+    }
+    25%{
+        color: olivedrab;
+    }
+    50%{
+        color: orangered;
+    }
+    100%{
+        color: rgb(175, 124, 28);
+    }
+}
+
+
+.bio{
+     color: rgb(20, 46, 20);
+    font-family: monospace;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.skills-main-1{
+display: flex;
+align-items: center;
+justify-content: space-around;
+margin-top: 1.6rem;
+}
+
+.one-skills{
+    font-size: 1.4rem;
+    color: navy;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    animation: skill1 3s linear infinite;
+}
+
+@keyframes skill1 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.two-skills{
+    font-size: 1.4rem;
+    color: navy;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     animation: skill2 3s linear infinite;
+}
+
+@keyframes skill2 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.three-skills{
+    font-size: 1.4rem;
+    color: navy;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin-top:14px ;
+     animation: skill3 3s linear infinite;
+}
+
+@keyframes skill3 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.button-main{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.hire-btn{
+    height: 3rem;
+    width: 7rem;
+    border: 1px solid springgreen;
+    border-radius: 50px;
+    font-family: Arial narrow;
+    color: navy;
+    font-size: 1.3rem;
+    background-color: sandybrown;
+    animation: hire-btn 3s linear 3s infinite;
+}
+
+@keyframes hire-btn {
+    0%{
+        background-color: sandybrown;
+    }
+    20%{
+        background-color: rgb(126, 75, 30);
+    }
+    40%{
+        background-color: rgb(87, 45, 9);
+        color: white;
+    }
+    60%{
+        background-color: rgb(211, 196, 183);
+    }
+    80%{
+       background-color: rgb(94, 49, 10);
+       color: white;
+    }
+    100%{
+       background-color: rgb(3, 88, 24);
+    }
+}
